@@ -1,0 +1,1 @@
+This will hold all non technical info on the app
